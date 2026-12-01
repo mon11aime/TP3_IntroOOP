@@ -5,15 +5,15 @@ public class MainApp {
 public static void main(String[] args) {
 
 // A. Create book1 via the PARAMETERIZED constructor
-Book book1 = new Book("Clean Code", "Robert C. Martin", 3200.0, 2008);
+Book book1 = new Book("Clean Code", "Robert C. Martin", 3200.0, 2008,464);
 
 // B. Create book2 via the DEFAULT constructor + setters
 Book book2 = new Book();
-//book2.setTitle("Effective Java");
-//book2.setAuthor("Joshua Bloch");
-//book2.setPrice(4500.0);
-//book2.setYear(2018);
-
+book2.setTitle("Effective Java");
+book2.setAuthor("Joshua Bloch");
+book2.setPrice(4500.0);
+book2.setYear(2018);
+book2.setPages(416);
 // C. Display both
 System.out.println("--- Book 1 ---");
 book1.displayInfo();
@@ -44,5 +44,10 @@ book3.displayInfo();
 
 // H. Static counter
 System.out.println("Total books created: " + Book.getBookCount());
+System.out.println("=== Book 1 ===");
+book1.displayInfo();
+
+System.out.println("=== Book 2 ===");
+book2.displayInfo();
 }
 }
