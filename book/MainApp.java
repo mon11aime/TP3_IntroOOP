@@ -13,6 +13,7 @@ book2.setTitle("Effective Java");
 book2.setAuthor("Joshua Bloch");
 book2.setPrice(4500.0);
 book2.setYear(2018);
+//task1
 book2.setPages(416);
 // C. Display both
 System.out.println("--- Book 1 ---");
@@ -49,5 +50,11 @@ book1.displayInfo();
 
 System.out.println("=== Book 2 ===");
 book2.displayInfo();
+
+//task2
+
+Book book4 = new Book("The Alchemist", "Paulo Coelho", 2500.0, 1988, 208);
+System.out.println("=== Book 4 ===");
+book4.displayInfo();
 }
 }
