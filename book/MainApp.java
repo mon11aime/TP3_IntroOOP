@@ -60,7 +60,27 @@ Book book4 = new Book("My Book", "My Author", 2000.0, 2020, 150);
 System.out.println("=== Book 4 ===");
 book4.displayInfo();
 
+//task3
 
+System.out.println("\n--- Testing invalid pages: 0 ---");
+book4.setPages(0);
+book4.displayInfo();
+
+System.out.println("\n--- Testing invalid pages: -10 ---");
+book4.setPages(-10);
+book4.displayInfo();
+
+System.out.println("\n--- Testing invalid year: 2050 ---");
+book4.setYear(2050);
+book4.displayInfo();
+
+System.out.println("\n--- Testing valid pages: 300 ---");
+book4.setPages(300);
+book4.displayInfo();
+
+System.out.println("\n--- Testing valid year: 2020 ---");
+book4.setYear(2020);
+book4.displayInfo();
 
 }
 }
