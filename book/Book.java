@@ -6,6 +6,7 @@ public class Book {
 	private String author;
 	private double price;
 	private int year;
+	//task1
 	private int pages;
 	// 2. Static Attribute (shared by all objects)
 	private static int bookCount = 0;
@@ -16,6 +17,7 @@ public class Book {
 	this.author = "Unknown";
 	this.price = 1.0;
 	this.year = 2026;
+	//task1
 	this.pages = 1;
 	bookCount++;
 	}
@@ -26,6 +28,7 @@ public class Book {
 	    setAuthor(author);
 	    setPrice(price);
 	    setYear(year);
+	  //task1
 	    setPages(pages);
 	    bookCount++;
 	}
@@ -40,6 +43,7 @@ public class Book {
 	public double getPrice() { return price; }
 	public int getYear() { return year; }
 	public static int getBookCount() { return bookCount; }
+	//task1
 	public int getPages() {return pages;}
 	// 7. Setters with Validation
 	public void setTitle(String title) {
@@ -73,6 +77,7 @@ public class Book {
 	System.out.println("Invalid year. Must be between 1400 and 2026.");
 	}
 	}
+	//task1
 	public void setPages(int pages) {
 	    if (pages > 0) {
 	        this.pages = pages;
@@ -87,6 +92,7 @@ public class Book {
 	System.out.println("Price : " + price + " DA");
 	System.out.println("Year : " + year);
 	System.out.println("------------------------------------");
+	//task1
 	System.out.println("Pages : " + pages);
 	}
 
