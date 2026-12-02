@@ -53,8 +53,14 @@ book2.displayInfo();
 
 //task2
 
-Book book4 = new Book("The Alchemist", "Paulo Coelho", 2500.0, 1988, 208);
+//task2
+
+Book book4 = new Book("My Book", "My Author", 2000.0, 2020, 150);
+
 System.out.println("=== Book 4 ===");
 book4.displayInfo();
+
+
+
 }
 }
