@@ -81,6 +81,10 @@ book4.displayInfo();
 System.out.println("\n--- Testing valid year: 2020 ---");
 book4.setYear(2020);
 book4.displayInfo();
-
+//Task 4
+System.out.println("Book 1 is long? " + book1.isLongBook());
+System.out.println("Book 2 is long? " + book2.isLongBook());
+System.out.println("Book 3 is long? " + book3.isLongBook());
+System.out.println("Book 4 is long? " + book4.isLongBook());
 }
 }
