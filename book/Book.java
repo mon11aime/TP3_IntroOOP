@@ -37,6 +37,12 @@ public class Book {
 	public Book(Book other) {
 	    this(other.title, other.author, other.price, other.year, other.pages);
 	}
+	//task5
+
+public Book(String title, String author) {
+    this(title, author, 1.0, 2026, 1);
+}
+
 	// 6. Getters
 	public String getTitle() { return title; }
 	public String getAuthor() { return author; }

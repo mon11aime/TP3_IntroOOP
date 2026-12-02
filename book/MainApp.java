@@ -86,5 +86,11 @@ System.out.println("Book 1 is long? " + book1.isLongBook());
 System.out.println("Book 2 is long? " + book2.isLongBook());
 System.out.println("Book 3 is long? " + book3.isLongBook());
 System.out.println("Book 4 is long? " + book4.isLongBook());
+
+// Task 5
+
+Book book5 = new Book("My Book", "My Author");
+System.out.println("=== Book 5 ===");
+book5.displayInfo();
 }
 }
